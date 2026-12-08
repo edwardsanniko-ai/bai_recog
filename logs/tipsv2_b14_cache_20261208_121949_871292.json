@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-12-08T12:19:49.871292+08:00",
+  "status": "tipsv2_b14_features_cached_no_training_or_metrics",
+  "paper_model": "google/tipsv2-b14",
+  "model_repo": "google/tipsv2-b14",
+  "resolved_revision": "ed1e4dc6b74bf3935ae099e9d5eb30fa96528454",
+  "weights_sha256": "c19aec1a777c381cc3d351b4882c56fc3041505c8f5b97535816a92dce3d20c5",
+  "config_relative": "configs/baseline_tipsv2_b14.json",
+  "config_sha256": "518b09ff48f2eca1c495462c493ed2723f277b4dba6caa9740e9f1ea06745516",
+  "script_sha256": "096fab69bad4e8b2700189fb1e1d6a92ea6552425d15f83b9cb5c13926f9cb1d",
+  "code_commit": "625120650931f580c594c4915ddfc5ba1f8896e0",
+  "smoke_report_relative": "logs/tipsv2_b14_smoke_20261208_121015_804599.json",
+  "smoke_report_sha256": "0d2eb3cb81d9e47e5730df4855dc56a317ee83d088e5970211d4de93fbac962f",
+  "manifest_sha256": "c88f5d1ed93293e5a69d13ea68581d551e68e47b3a52357187cfbb08b8dda04d",
+  "cache_relative": "cache/tipsv2_b14_features_20261208_121949_871292.npz",
+  "cache_sha256": "37e577ee17069d55f332e45bd69ef177d238e4955bb8ae4b5e139609cb7dc64a",
+  "feature_source": "official_tipsv2_encode_image_cls_token_0",
+  "feature_shape": [
+    620,
+    768
+  ],
+  "feature_dtype": "float32",
+  "label_shape": [
+    620
+  ],
+  "all_finite": true,
+  "readback_identical": true,
+  "split_counts": {
+    "train": 434,
+    "validation": 93,
+    "test": 93
+  },
+  "extraction_batch_size": 8,
+  "extraction_seconds": 558.83,
+  "peak_gpu_gib": 1.6512,
+  "all_parameters_frozen": true,
+  "optimizer_updates": 0,
+  "classification_performed": false,
+  "test_evaluated": false,
+  "allow_tf32": false,
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch_version": "2.8.0+cu128",
+  "transformers_version": "4.57.3",
+  "pillow_version": "11.3.0"
+}

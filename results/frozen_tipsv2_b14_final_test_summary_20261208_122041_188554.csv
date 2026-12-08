@@ -1,0 +1,2 @@
+model,Accuracy,Precision_macro,Recall_macro,F1_macro,correct,total
+tipsv2_b14,0.8279569892473119,0.8355235042735042,0.8336192810457517,0.8251365338406496,77,93
