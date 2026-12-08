@@ -1,0 +1,2 @@
+model,Accuracy,Precision_macro,Recall_macro,F1_macro,correct,total
+mage_vit,0.8064516129032258,0.8054232804232804,0.8094771241830064,0.8068100358422939,75,93

@@ -1,0 +1,230 @@
+{
+  "timestamp": "2026-12-07T23:09:19.216875-05:00",
+  "status": "frozen_linear_probe_validation_comparison_complete",
+  "config_relative": "configs/frozen_linear_probe_single_mage_vit.json",
+  "config_sha256": "e91fb90d3a2a2a5fef2378db5f47a328f66fd222311561ea972bb413411fa896",
+  "manifest_sha256": "c88f5d1ed93293e5a69d13ea68581d551e68e47b3a52357187cfbb08b8dda04d",
+  "train_count": 434,
+  "validation_count": 93,
+  "results": [
+    {
+      "model_id": "mage_vit",
+      "cache_relative": "cache/mage_vit_features_20261208_120844_868582.npz",
+      "cache_sha256": "bff27f0ad7ea49c1c93e17771c95ecd05f37848069a3e8400f670243caf0d554",
+      "feature_dimension": 1024,
+      "model_metadata": {
+        "model_id": "microsoft/Mage-ViT",
+        "model_revision": "de3bd807f06fc9e8045540041dad3bf429a1eae7"
+      },
+      "C_cross_validation": [
+        {
+          "C": 0.0001,
+          "fold_macro_f1": [
+            0.5543678413243631,
+            0.5745994745994746,
+            0.5461527751001435,
+            0.5456649831649831,
+            0.6461771049459791
+          ],
+          "mean_macro_f1": 0.5733924358269886,
+          "sample_std_macro_f1": 0.042343272620883735
+        },
+        {
+          "C": 0.001,
+          "fold_macro_f1": [
+            0.7670381599159187,
+            0.7917202609012953,
+            0.7920174833218313,
+            0.7357534058904304,
+            0.7306327887447432
+          ],
+          "mean_macro_f1": 0.7634324197548439,
+          "sample_std_macro_f1": 0.0294629121985163
+        },
+        {
+          "C": 0.01,
+          "fold_macro_f1": [
+            0.7890950764189002,
+            0.8038208917519262,
+            0.7892012822953602,
+            0.8089735250061336,
+            0.7823135867963454
+          ],
+          "mean_macro_f1": 0.7946808724537331,
+          "sample_std_macro_f1": 0.011202640870938658
+        },
+        {
+          "C": 0.1,
+          "fold_macro_f1": [
+            0.8002802230624809,
+            0.8744716596728092,
+            0.8362037037037037,
+            0.8757273218480116,
+            0.7823135867963454
+          ],
+          "mean_macro_f1": 0.8337992990166703,
+          "sample_std_macro_f1": 0.04240367966770208
+        },
+        {
+          "C": 1.0,
+          "fold_macro_f1": [
+            0.8744847670250896,
+            0.9211846917450366,
+            0.886610869972939,
+            0.8975411561618459,
+            0.8299847959618075
+          ],
+          "mean_macro_f1": 0.8819612561733438,
+          "sample_std_macro_f1": 0.03376492409398112
+        },
+        {
+          "C": 10.0,
+          "fold_macro_f1": [
+            0.851970586712893,
+            0.9327324584944163,
+            0.8739675519034228,
+            0.9170771756978654,
+            0.8093194672505017
+          ],
+          "mean_macro_f1": 0.8770134480118198,
+          "sample_std_macro_f1": 0.04982119985938578
+        },
+        {
+          "C": 100.0,
+          "fold_macro_f1": [
+            0.8074962543827732,
+            0.9548866618179744,
+            0.8525596715112845,
+            0.9410780790091134,
+            0.7953715165209417
+          ],
+          "mean_macro_f1": 0.8702784366484174,
+          "sample_std_macro_f1": 0.07422557654836774
+        }
+      ],
+      "selected_C": 1.0,
+      "selected_C_train_cv_macro_f1": 0.8819612561733438,
+      "validation_metrics": {
+        "accuracy": 0.8924731182795699,
+        "macro_precision": 0.8953256302521009,
+        "macro_recall": 0.8967145191409899,
+        "macro_f1": 0.894901060501728,
+        "weighted_f1": 0.8910763416576328
+      },
+      "validation_per_class": {
+        "geometric": {
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1-score": 0.967741935483871,
+          "support": 15.0
+        },
+        "animal": {
+          "precision": 0.8235294117647058,
+          "recall": 0.875,
+          "f1-score": 0.8484848484848485,
+          "support": 16.0
+        },
+        "antique object": {
+          "precision": 0.8823529411764706,
+          "recall": 0.9375,
+          "f1-score": 0.9090909090909091,
+          "support": 16.0
+        },
+        "plant": {
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9655172413793104,
+          "support": 15.0
+        },
+        "Chinese character": {
+          "precision": 0.9285714285714286,
+          "recall": 0.9285714285714286,
+          "f1-score": 0.9285714285714286,
+          "support": 14.0
+        },
+        "combined": {
+          "precision": 0.8,
+          "recall": 0.7058823529411765,
+          "f1-score": 0.75,
+          "support": 17.0
+        },
+        "accuracy": 0.8924731182795699,
+        "macro avg": {
+          "precision": 0.8953256302521009,
+          "recall": 0.8967145191409899,
+          "f1-score": 0.894901060501728,
+          "support": 93.0
+        },
+        "weighted avg": {
+          "precision": 0.892006641366224,
+          "recall": 0.8924731182795699,
+          "f1-score": 0.8910763416576328,
+          "support": 93.0
+        }
+      },
+      "validation_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          15,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          14,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          13,
+          0
+        ],
+        [
+          0,
+          3,
+          2,
+          0,
+          0,
+          12
+        ]
+      ],
+      "prediction_relative": "results/frozen_linear_probe_mage_vit_validation_20261207_230919_216875.csv",
+      "prediction_sha256": "1976496157c077493f1548b7f36042658c33d31c90febad3f8b3b322401c83dc",
+      "backbone_parameter_updates": 0,
+      "test_evaluated": false
+    }
+  ],
+  "ranking_by_validation_macro_f1": [
+    "mage_vit"
+  ],
+  "selected_by_validation_macro_f1": "mage_vit",
+  "interpretation_scope": "frozen_representation_linear_separability_only",
+  "backbone_parameter_updates": 0,
+  "test_dataset_instantiated": false,
+  "test_evaluated": false,
+  "sklearn_version": "1.9.1"
+}

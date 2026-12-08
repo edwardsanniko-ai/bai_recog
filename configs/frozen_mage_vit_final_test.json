@@ -1,0 +1,42 @@
+{
+  "experiment_name": "locked_frozen_mage_vit_final_test",
+  "status": "locked_before_test_evaluation",
+  "validation_report": "logs/frozen_linear_probe_comparison_20261207_230919_216875.json",
+  "validation_report_sha256": "bf39f18caf85debb3857630b21c3af7e6ed49fc04dafd7feb7885bbd14e99208",
+  "validation_config": "configs/frozen_linear_probe_single_mage_vit.json",
+  "validation_config_sha256": "e91fb90d3a2a2a5fef2378db5f47a328f66fd222311561ea972bb413411fa896",
+  "manifest": "data/splits.json",
+  "manifest_sha256": "c88f5d1ed93293e5a69d13ea68581d551e68e47b3a52357187cfbb08b8dda04d",
+  "sklearn_version": "1.9.1",
+  "models": [
+    {
+      "id": "mage_vit",
+      "C": 1.0,
+      "cache": "cache/mage_vit_features_20261208_120844_868582.npz",
+      "cache_sha256": "bff27f0ad7ea49c1c93e17771c95ecd05f37848069a3e8400f670243caf0d554"
+    }
+  ],
+  "feature_processing": "per_sample_l2_normalization_float64",
+  "fit_split": "train",
+  "fit_count": 434,
+  "validation_used_for_refit": false,
+  "test_split": "test",
+  "test_count": 93,
+  "metrics": [
+    "accuracy",
+    "macro_precision",
+    "macro_recall",
+    "macro_f1"
+  ],
+  "zero_division": 0,
+  "report_per_class": true,
+  "confusion_matrix_rows": "true",
+  "confusion_matrix_columns": "predicted",
+  "backbone_parameter_updates": 0,
+  "hyperparameter_search_during_final_test": false,
+  "ensemble": false,
+  "test_time_augmentation": false,
+  "post_test_tuning_allowed": false,
+  "historical_test_exposure": true,
+  "historical_test_exposure_note": "Evaluated on the exact same 93 test images and identical train-only LinearSVC protocol as frozen_top4_final_test.json."
+}

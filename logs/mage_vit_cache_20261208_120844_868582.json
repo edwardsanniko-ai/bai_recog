@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-12-08T12:08:44.868582+08:00",
+  "status": "mage_vit_features_cached_no_training_or_metrics",
+  "paper_model": "microsoft/Mage-ViT",
+  "model_repo": "microsoft/Mage-ViT",
+  "resolved_revision": "de3bd807f06fc9e8045540041dad3bf429a1eae7",
+  "weights_sha256": "7848ad33832ef5a49c58c0d67a83d9269ace91349585e9a797364f8a0c535799",
+  "config_relative": "configs/baseline_mage_vit.json",
+  "config_sha256": "16862182f83b15a5a047ceb372bad0f5b8131a04aa6f851ec0cba66685be1270",
+  "script_sha256": "1c64e5e8d6742eb6af03f5533675ce4e232b4b8585f9f3adc0c246c4eba57186",
+  "code_commit": "d1d631f9ca4219aedb57138ad25b9237277cbd45",
+  "smoke_report_relative": "logs/mage_vit_smoke_20261208_120259_967928.json",
+  "smoke_report_sha256": "71494d5c8701d4eb32e2cfb1e35d90e56d2bcbf5ab68d4564c578b7af7e94f11",
+  "manifest_sha256": "c88f5d1ed93293e5a69d13ea68581d551e68e47b3a52357187cfbb08b8dda04d",
+  "cache_relative": "cache/mage_vit_features_20261208_120844_868582.npz",
+  "cache_sha256": "bff27f0ad7ea49c1c93e17771c95ecd05f37848069a3e8400f670243caf0d554",
+  "feature_source": "official_mage_vit_pooler_output",
+  "feature_shape": [
+    620,
+    1024
+  ],
+  "feature_dtype": "float32",
+  "label_shape": [
+    620
+  ],
+  "all_finite": true,
+  "readback_identical": true,
+  "split_counts": {
+    "train": 434,
+    "validation": 93,
+    "test": 93
+  },
+  "extraction_batch_size": 16,
+  "extraction_seconds": 328.67,
+  "peak_gpu_gib": 1.3852,
+  "all_parameters_frozen": true,
+  "optimizer_updates": 0,
+  "classification_performed": false,
+  "test_evaluated": false,
+  "allow_tf32": false,
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch_version": "2.8.0+cu128",
+  "transformers_version": "4.57.3",
+  "pillow_version": "11.3.0"
+}
