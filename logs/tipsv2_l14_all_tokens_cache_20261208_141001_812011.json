@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-12-08T14:10:01.812011+08:00",
+  "status": "tipsv2_l14_all_tokens_cached_no_training_or_metrics",
+  "paper_model": "google/tipsv2-l14",
+  "resolved_revision": "52847a71eb02a3082c370fbcd98cd799687bd4d0",
+  "weights_sha256": "c75707eabca655e641a6c47a59dd26b347290ceadb993b34af184e7f654c5809",
+  "manifest_sha256": "c88f5d1ed93293e5a69d13ea68581d551e68e47b3a52357187cfbb08b8dda04d",
+  "code_commit": "fadfcecedbed78dfc6842951b34109ffb0e85e86",
+  "cache_relative": "cache/tipsv2_l14_all_tokens_20261208_141001_812011.npz",
+  "cls_shape": [
+    620,
+    1024
+  ],
+  "register_shape": [
+    620,
+    1,
+    1024
+  ],
+  "patch_shape": [
+    620,
+    1024,
+    1024
+  ],
+  "patch_dtype": "float16",
+  "sdpa_patched_blocks": 24,
+  "baseline_cls_min_cosine": 0.9999313802167827,
+  "baseline_cls_mean_cosine": 0.999992882212539,
+  "extraction_batch_size": 16,
+  "extraction_seconds": 390.81,
+  "peak_gpu_gib": 2.3635,
+  "compute_dtype": "bfloat16_autocast_sdpa",
+  "test_evaluated": false,
+  "torch_version": "2.8.0+cu128",
+  "transformers_version": "4.57.3"
+}

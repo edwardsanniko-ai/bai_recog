@@ -1,0 +1,1303 @@
+{
+  "timestamp": "2026-12-08T14:17:15.165185+08:00",
+  "status": "tipsv2_l14_spatial_token_ablation_validation_only",
+  "cache_relative": "cache/tipsv2_l14_all_tokens_20261208_141001_812011.npz",
+  "code_commit": "fadfcecedbed78dfc6842951b34109ffb0e85e86",
+  "sklearn_version": "1.9.1",
+  "test_evaluated": false,
+  "backbone_parameter_updates": 0,
+  "categories": [
+    "geometric",
+    "animal",
+    "antique object",
+    "plant",
+    "Chinese character",
+    "combined"
+  ],
+  "results": [
+    {
+      "feature_dim": 1024,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9084703929479062,
+      "val_accuracy": 0.9139784946236559,
+      "val_macro_precision": 0.9167542016806722,
+      "val_macro_recall": 0.917016806722689,
+      "val_macro_f1": 0.9159333919295968,
+      "val_correct": 85,
+      "val_per_class_f1": {
+        "geometric": 0.967741935483871,
+        "animal": 0.8666666666666667,
+        "antique object": 0.9090909090909091,
+        "plant": 1.0,
+        "Chinese character": 0.9285714285714286,
+        "combined": 0.8235294117647058
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          15,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          13,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "cv_curve": [
+        {
+          "C": 0.0001,
+          "mean_macro_f1": 0.1459522615306141,
+          "sample_std": 0.02613497995588795
+        },
+        {
+          "C": 0.001,
+          "mean_macro_f1": 0.30249806345117414,
+          "sample_std": 0.04914992671697287
+        },
+        {
+          "C": 0.01,
+          "mean_macro_f1": 0.8330706060184566,
+          "sample_std": 0.022925163364923572
+        },
+        {
+          "C": 0.1,
+          "mean_macro_f1": 0.8694755003907112,
+          "sample_std": 0.03673564661590164
+        },
+        {
+          "C": 1.0,
+          "mean_macro_f1": 0.9006458926138199,
+          "sample_std": 0.03623645640317113
+        },
+        {
+          "C": 10.0,
+          "mean_macro_f1": 0.9084703929479062,
+          "sample_std": 0.0339220263866073
+        },
+        {
+          "C": 100.0,
+          "mean_macro_f1": 0.8992491448182957,
+          "sample_std": 0.034084219361943446
+        }
+      ],
+      "variant": "A0_cls_only_baseline",
+      "description": "CLS only (1024D baseline)"
+    },
+    {
+      "feature_dim": 2048,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9104084916608526,
+      "val_accuracy": 0.9032258064516129,
+      "val_macro_precision": 0.9082131784337667,
+      "val_macro_recall": 0.9066001400560224,
+      "val_macro_f1": 0.9054984133404601,
+      "val_correct": 84,
+      "val_per_class_f1": {
+        "geometric": 0.967741935483871,
+        "animal": 0.8275862068965517,
+        "antique object": 0.9090909090909091,
+        "plant": 1.0,
+        "Chinese character": 0.9285714285714286,
+        "combined": 0.8
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          15,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          13,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "cv_curve": [
+        {
+          "C": 0.0001,
+          "mean_macro_f1": 0.12616190882114708,
+          "sample_std": 0.04422926660893272
+        },
+        {
+          "C": 0.001,
+          "mean_macro_f1": 0.29248941839843645,
+          "sample_std": 0.04192566400853442
+        },
+        {
+          "C": 0.01,
+          "mean_macro_f1": 0.8188652710305033,
+          "sample_std": 0.028047784463310618
+        },
+        {
+          "C": 0.1,
+          "mean_macro_f1": 0.872881488249015,
+          "sample_std": 0.053302314743775864
+        },
+        {
+          "C": 1.0,
+          "mean_macro_f1": 0.9073124801723189,
+          "sample_std": 0.03797068050639832
+        },
+        {
+          "C": 10.0,
+          "mean_macro_f1": 0.9104084916608526,
+          "sample_std": 0.032401559380430996
+        },
+        {
+          "C": 100.0,
+          "mean_macro_f1": 0.9015660521083104,
+          "sample_std": 0.03291249623084992
+        }
+      ],
+      "variant": "A1_cls_plus_reg",
+      "description": "CLS + Register/2nd-CLS mean (2048D, equal weight)"
+    },
+    {
+      "feature_dim": 2048,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9129852377482534,
+      "val_accuracy": 0.9139784946236559,
+      "val_macro_precision": 0.9167542016806722,
+      "val_macro_recall": 0.917016806722689,
+      "val_macro_f1": 0.9159333919295968,
+      "val_correct": 85,
+      "val_per_class_f1": {
+        "geometric": 0.967741935483871,
+        "animal": 0.8666666666666667,
+        "antique object": 0.9090909090909091,
+        "plant": 1.0,
+        "Chinese character": 0.9285714285714286,
+        "combined": 0.8235294117647058
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          15,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          13,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "cv_curve": [
+        {
+          "C": 0.0001,
+          "mean_macro_f1": 0.1386483642612048,
+          "sample_std": 0.03596644207343897
+        },
+        {
+          "C": 0.001,
+          "mean_macro_f1": 0.299436027240065,
+          "sample_std": 0.03803319371220464
+        },
+        {
+          "C": 0.01,
+          "mean_macro_f1": 0.8329166903767362,
+          "sample_std": 0.018501989681600415
+        },
+        {
+          "C": 0.1,
+          "mean_macro_f1": 0.8718398078435726,
+          "sample_std": 0.042971727753243406
+        },
+        {
+          "C": 1.0,
+          "mean_macro_f1": 0.9048193652568883,
+          "sample_std": 0.032573952453369866
+        },
+        {
+          "C": 10.0,
+          "mean_macro_f1": 0.9129852377482534,
+          "sample_std": 0.03161993237914877
+        },
+        {
+          "C": 100.0,
+          "mean_macro_f1": 0.8969882994607634,
+          "sample_std": 0.03371108527985679
+        }
+      ],
+      "variant": "A1b_cls_plus_reg_w05",
+      "description": "CLS + 0.5*Register/2nd-CLS mean (2048D)"
+    },
+    {
+      "feature_dim": 2048,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9221066049897539,
+      "val_accuracy": 0.9247311827956989,
+      "val_macro_precision": 0.9279645191409897,
+      "val_macro_recall": 0.9289215686274509,
+      "val_macro_f1": 0.9274673714835986,
+      "val_correct": 86,
+      "val_per_class_f1": {
+        "geometric": 1.0,
+        "animal": 0.8666666666666667,
+        "antique object": 0.9090909090909091,
+        "plant": 1.0,
+        "Chinese character": 0.9655172413793104,
+        "combined": 0.8235294117647058
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          15,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "cv_curve": [
+        {
+          "C": 0.0001,
+          "mean_macro_f1": 0.14828375401907185,
+          "sample_std": 0.022016634613081155
+        },
+        {
+          "C": 0.001,
+          "mean_macro_f1": 0.26272718125328465,
+          "sample_std": 0.04105232135314944
+        },
+        {
+          "C": 0.01,
+          "mean_macro_f1": 0.7973717999914997,
+          "sample_std": 0.03960840723533575
+        },
+        {
+          "C": 0.1,
+          "mean_macro_f1": 0.873356631834341,
+          "sample_std": 0.023229981705687793
+        },
+        {
+          "C": 1.0,
+          "mean_macro_f1": 0.8993968479754431,
+          "sample_std": 0.02609389365011436
+        },
+        {
+          "C": 10.0,
+          "mean_macro_f1": 0.9221066049897539,
+          "sample_std": 0.019256035308260238
+        },
+        {
+          "C": 100.0,
+          "mean_macro_f1": 0.9128002012612692,
+          "sample_std": 0.034464677669565555
+        }
+      ],
+      "variant": "A2_cls_plus_patch_mean",
+      "description": "CLS + Patch mean (2048D, equal weight)"
+    },
+    {
+      "feature_dim": 3072,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.929130603241271,
+      "val_accuracy": 0.9354838709677419,
+      "val_macro_precision": 0.9401649548708372,
+      "val_macro_recall": 0.9393382352941176,
+      "val_macro_f1": 0.9385620915032679,
+      "val_correct": 87,
+      "val_per_class_f1": {
+        "geometric": 1.0,
+        "animal": 0.8666666666666667,
+        "antique object": 0.9411764705882353,
+        "plant": 1.0,
+        "Chinese character": 1.0,
+        "combined": 0.8235294117647058
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "cv_curve": [
+        {
+          "C": 0.0001,
+          "mean_macro_f1": 0.11883018202894644,
+          "sample_std": 0.06362233400173033
+        },
+        {
+          "C": 0.001,
+          "mean_macro_f1": 0.16828912197169615,
+          "sample_std": 0.04676394218124296
+        },
+        {
+          "C": 0.01,
+          "mean_macro_f1": 0.7674669231351208,
+          "sample_std": 0.0431828060776397
+        },
+        {
+          "C": 0.1,
+          "mean_macro_f1": 0.8684017854764778,
+          "sample_std": 0.031175405852731628
+        },
+        {
+          "C": 1.0,
+          "mean_macro_f1": 0.8952469883585013,
+          "sample_std": 0.02433195975685415
+        },
+        {
+          "C": 10.0,
+          "mean_macro_f1": 0.929130603241271,
+          "sample_std": 0.022793176745716227
+        },
+        {
+          "C": 100.0,
+          "mean_macro_f1": 0.92219066918014,
+          "sample_std": 0.02464612837878902
+        }
+      ],
+      "variant": "A3_cls_plus_patch_mean_max",
+      "description": "CLS + Patch mean + Patch max (3072D, equal weight)"
+    },
+    {
+      "feature_dim": 3072,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9262757975309395,
+      "val_accuracy": 0.9247311827956989,
+      "val_macro_precision": 0.9279645191409897,
+      "val_macro_recall": 0.9289215686274509,
+      "val_macro_f1": 0.9274673714835986,
+      "val_correct": 86,
+      "val_per_class_f1": {
+        "geometric": 1.0,
+        "animal": 0.8666666666666667,
+        "antique object": 0.9090909090909091,
+        "plant": 1.0,
+        "Chinese character": 0.9655172413793104,
+        "combined": 0.8235294117647058
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          15,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "cv_curve": [
+        {
+          "C": 0.0001,
+          "mean_macro_f1": 0.11886370608958967,
+          "sample_std": 0.0636377414789175
+        },
+        {
+          "C": 0.001,
+          "mean_macro_f1": 0.2577457613622474,
+          "sample_std": 0.03311679100323417
+        },
+        {
+          "C": 0.01,
+          "mean_macro_f1": 0.8094400816924191,
+          "sample_std": 0.030970462212744614
+        },
+        {
+          "C": 0.1,
+          "mean_macro_f1": 0.8681850423421885,
+          "sample_std": 0.031574047390532274
+        },
+        {
+          "C": 1.0,
+          "mean_macro_f1": 0.9008253186638375,
+          "sample_std": 0.0343657558396762
+        },
+        {
+          "C": 10.0,
+          "mean_macro_f1": 0.9262757975309395,
+          "sample_std": 0.02240758403689739
+        },
+        {
+          "C": 100.0,
+          "mean_macro_f1": 0.9126295286032029,
+          "sample_std": 0.026342362183694755
+        }
+      ],
+      "variant": "A3b_cls_plus_patch_mean_max_w05",
+      "description": "CLS + 0.5*Patch mean + 0.5*Patch max (3072D)"
+    },
+    {
+      "feature_dim": 3072,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9313225213574622,
+      "val_accuracy": 0.9354838709677419,
+      "val_macro_precision": 0.9401649548708372,
+      "val_macro_recall": 0.9393382352941176,
+      "val_macro_f1": 0.9385620915032679,
+      "val_correct": 87,
+      "val_per_class_f1": {
+        "geometric": 1.0,
+        "animal": 0.8666666666666667,
+        "antique object": 0.9411764705882353,
+        "plant": 1.0,
+        "Chinese character": 1.0,
+        "combined": 0.8235294117647058
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "cv_curve": [
+        {
+          "C": 0.0001,
+          "mean_macro_f1": 0.11575263121227139,
+          "sample_std": 0.06081665418548672
+        },
+        {
+          "C": 0.001,
+          "mean_macro_f1": 0.16409794640084074,
+          "sample_std": 0.03374295298867684
+        },
+        {
+          "C": 0.01,
+          "mean_macro_f1": 0.7495069634340356,
+          "sample_std": 0.0502741247711655
+        },
+        {
+          "C": 0.1,
+          "mean_macro_f1": 0.8612556442921159,
+          "sample_std": 0.038499151137912226
+        },
+        {
+          "C": 1.0,
+          "mean_macro_f1": 0.8921769647303028,
+          "sample_std": 0.027673071741231663
+        },
+        {
+          "C": 10.0,
+          "mean_macro_f1": 0.9313225213574622,
+          "sample_std": 0.026907315814042845
+        },
+        {
+          "C": 100.0,
+          "mean_macro_f1": 0.924619301941141,
+          "sample_std": 0.031045006352945048
+        }
+      ],
+      "variant": "A4_cls_plus_patch_mean_std",
+      "description": "CLS + Patch mean + Patch std (3072D, spatial diversity)"
+    },
+    {
+      "feature_dim": 3072,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9262757975309395,
+      "val_accuracy": 0.9247311827956989,
+      "val_macro_precision": 0.9279645191409897,
+      "val_macro_recall": 0.9289215686274509,
+      "val_macro_f1": 0.9274673714835986,
+      "val_correct": 86,
+      "val_per_class_f1": {
+        "geometric": 1.0,
+        "animal": 0.8666666666666667,
+        "antique object": 0.9090909090909091,
+        "plant": 1.0,
+        "Chinese character": 0.9655172413793104,
+        "combined": 0.8235294117647058
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          15,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "cv_curve": [
+        {
+          "C": 0.0001,
+          "mean_macro_f1": 0.11814684984641766,
+          "sample_std": 0.06296015705097632
+        },
+        {
+          "C": 0.001,
+          "mean_macro_f1": 0.2485014718005158,
+          "sample_std": 0.025022219347042324
+        },
+        {
+          "C": 0.01,
+          "mean_macro_f1": 0.8020388307259017,
+          "sample_std": 0.04086162632700811
+        },
+        {
+          "C": 0.1,
+          "mean_macro_f1": 0.8681850423421885,
+          "sample_std": 0.031574047390532274
+        },
+        {
+          "C": 1.0,
+          "mean_macro_f1": 0.9031909734432855,
+          "sample_std": 0.03432074062388309
+        },
+        {
+          "C": 10.0,
+          "mean_macro_f1": 0.9262757975309395,
+          "sample_std": 0.02240758403689739
+        },
+        {
+          "C": 100.0,
+          "mean_macro_f1": 0.9077174297502439,
+          "sample_std": 0.026858168132547537
+        }
+      ],
+      "variant": "A4b_cls_plus_patch_mean_std_w05",
+      "description": "CLS + 0.5*Patch mean + 0.5*Patch std (3072D)"
+    },
+    {
+      "feature_dim": 4096,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9230599033128968,
+      "val_accuracy": 0.9247311827956989,
+      "val_macro_precision": 0.9280092592592593,
+      "val_macro_recall": 0.9295343137254902,
+      "val_macro_f1": 0.9279608226477297,
+      "val_correct": 86,
+      "val_per_class_f1": {
+        "geometric": 1.0,
+        "animal": 0.8387096774193549,
+        "antique object": 0.9411764705882353,
+        "plant": 1.0,
+        "Chinese character": 1.0,
+        "combined": 0.7878787878787878
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          0,
+          13
+        ]
+      ],
+      "cv_curve": [
+        {
+          "C": 0.0001,
+          "mean_macro_f1": 0.15958319816095806,
+          "sample_std": 0.023219795719984504
+        },
+        {
+          "C": 0.001,
+          "mean_macro_f1": 0.3839210248680267,
+          "sample_std": 0.05248297578808081
+        },
+        {
+          "C": 0.01,
+          "mean_macro_f1": 0.8288341638549548,
+          "sample_std": 0.024368825564265863
+        },
+        {
+          "C": 0.1,
+          "mean_macro_f1": 0.8539860289794363,
+          "sample_std": 0.03381287682183929
+        },
+        {
+          "C": 1.0,
+          "mean_macro_f1": 0.919206448047426,
+          "sample_std": 0.034016579232854935
+        },
+        {
+          "C": 10.0,
+          "mean_macro_f1": 0.9230599033128968,
+          "sample_std": 0.03298807703165217
+        },
+        {
+          "C": 100.0,
+          "mean_macro_f1": 0.9112988879106625,
+          "sample_std": 0.03821214614105539
+        }
+      ],
+      "variant": "A5_center_border",
+      "description": "CLS + Center(16x16) + Border(ring) + (Center-Border) (4096D)"
+    },
+    {
+      "feature_dim": 5120,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9243647009372324,
+      "val_accuracy": 0.8924731182795699,
+      "val_macro_precision": 0.9016118728193031,
+      "val_macro_recall": 0.8962826797385621,
+      "val_macro_f1": 0.896826226136571,
+      "val_correct": 83,
+      "val_per_class_f1": {
+        "geometric": 1.0,
+        "animal": 0.8,
+        "antique object": 0.9090909090909091,
+        "plant": 0.9285714285714286,
+        "Chinese character": 0.9655172413793104,
+        "combined": 0.7777777777777778
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          15,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          13,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "cv_curve": [
+        {
+          "C": 0.0001,
+          "mean_macro_f1": 0.14725174358206944,
+          "sample_std": 0.022748339954389758
+        },
+        {
+          "C": 0.001,
+          "mean_macro_f1": 0.2659192437659844,
+          "sample_std": 0.04556755241245997
+        },
+        {
+          "C": 0.01,
+          "mean_macro_f1": 0.7993280046604327,
+          "sample_std": 0.04770844092919962
+        },
+        {
+          "C": 0.1,
+          "mean_macro_f1": 0.8730619374219994,
+          "sample_std": 0.028467744726154307
+        },
+        {
+          "C": 1.0,
+          "mean_macro_f1": 0.9014736502472331,
+          "sample_std": 0.032182881104128855
+        },
+        {
+          "C": 10.0,
+          "mean_macro_f1": 0.9243647009372324,
+          "sample_std": 0.02408896394243665
+        },
+        {
+          "C": 100.0,
+          "mean_macro_f1": 0.9175779200337969,
+          "sample_std": 0.03721038985924011
+        }
+      ],
+      "variant": "A6_spp_2x2",
+      "description": "CLS + 2x2 Quadrant Means (5120D, w=0.5 each)"
+    },
+    {
+      "feature_dim": 2048,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9292513154241873,
+      "val_accuracy": 0.9247311827956989,
+      "val_macro_precision": 0.9280092592592593,
+      "val_macro_recall": 0.9295343137254902,
+      "val_macro_f1": 0.9279608226477297,
+      "val_correct": 86,
+      "val_per_class_f1": {
+        "geometric": 1.0,
+        "animal": 0.8387096774193549,
+        "antique object": 0.9411764705882353,
+        "plant": 1.0,
+        "Chinese character": 1.0,
+        "combined": 0.7878787878787878
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          0,
+          13
+        ]
+      ],
+      "cv_curve": [
+        {
+          "C": 0.0001,
+          "mean_macro_f1": 0.15266061174898654,
+          "sample_std": 0.01662676435137415
+        },
+        {
+          "C": 0.001,
+          "mean_macro_f1": 0.35532107776179,
+          "sample_std": 0.04593034983718255
+        },
+        {
+          "C": 0.01,
+          "mean_macro_f1": 0.8379802903343437,
+          "sample_std": 0.03121053188912947
+        },
+        {
+          "C": 0.1,
+          "mean_macro_f1": 0.8793852675160501,
+          "sample_std": 0.027870344727645754
+        },
+        {
+          "C": 1.0,
+          "mean_macro_f1": 0.9082123128522832,
+          "sample_std": 0.042310349927019
+        },
+        {
+          "C": 10.0,
+          "mean_macro_f1": 0.9292513154241873,
+          "sample_std": 0.028689194368108642
+        },
+        {
+          "C": 100.0,
+          "mean_macro_f1": 0.9169937801581239,
+          "sample_std": 0.03619922817201652
+        }
+      ],
+      "variant": "A7_cls_plus_fg_top128",
+      "description": "CLS + Foreground Top-128 high-norm patch mean (2048D)"
+    },
+    {
+      "feature_dim": 5120,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9289895343879401,
+      "val_accuracy": 0.9032258064516129,
+      "val_macro_precision": 0.9062558356676004,
+      "val_macro_recall": 0.9087009803921569,
+      "val_macro_f1": 0.9065523388038601,
+      "val_correct": 84,
+      "val_per_class_f1": {
+        "geometric": 1.0,
+        "animal": 0.8,
+        "antique object": 0.9090909090909091,
+        "plant": 1.0,
+        "Chinese character": 0.9655172413793104,
+        "combined": 0.7647058823529411
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          15,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          0,
+          13
+        ]
+      ],
+      "cv_curve": [
+        {
+          "C": 0.0001,
+          "mean_macro_f1": 0.1237236193860427,
+          "sample_std": 0.059331797838051155
+        },
+        {
+          "C": 0.001,
+          "mean_macro_f1": 0.26731794156136257,
+          "sample_std": 0.03754549511294683
+        },
+        {
+          "C": 0.01,
+          "mean_macro_f1": 0.817332363463759,
+          "sample_std": 0.03246723437584797
+        },
+        {
+          "C": 0.1,
+          "mean_macro_f1": 0.8739488794873767,
+          "sample_std": 0.05098317971489691
+        },
+        {
+          "C": 1.0,
+          "mean_macro_f1": 0.9074378029892491,
+          "sample_std": 0.033867046413817097
+        },
+        {
+          "C": 10.0,
+          "mean_macro_f1": 0.9289895343879401,
+          "sample_std": 0.024288577516811707
+        },
+        {
+          "C": 100.0,
+          "mean_macro_f1": 0.9177769570809005,
+          "sample_std": 0.028447797608235688
+        }
+      ],
+      "variant": "A8_cls_reg_patch_std_cb",
+      "description": "CLS + 0.5*(Reg + PatchStd + Center + Border) (5120D)"
+    }
+  ]
+}
