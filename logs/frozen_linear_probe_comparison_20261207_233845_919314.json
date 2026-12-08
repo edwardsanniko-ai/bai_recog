@@ -1,0 +1,230 @@
+{
+  "timestamp": "2026-12-07T23:38:45.919314-05:00",
+  "status": "frozen_linear_probe_validation_comparison_complete",
+  "config_relative": "configs/frozen_linear_probe_single_fgclip2_base.json",
+  "config_sha256": "182fd984a2c3d4933f414c86c885597d4a80ac2090e4232544d685adbdc3c9fd",
+  "manifest_sha256": "c88f5d1ed93293e5a69d13ea68581d551e68e47b3a52357187cfbb08b8dda04d",
+  "train_count": 434,
+  "validation_count": 93,
+  "results": [
+    {
+      "model_id": "fgclip2_base",
+      "cache_relative": "cache/fgclip2_base_features_20261208_123813_733486.npz",
+      "cache_sha256": "0d8145baab5b4c8728e4d6fdacf2151d0cc29c20307ae3130943c6119dd8f714",
+      "feature_dimension": 768,
+      "model_metadata": {
+        "model_id": "qihoo360/fg-clip2-base",
+        "model_revision": "430fbc8a912c86fd4de601381b6245a0edab22f0"
+      },
+      "C_cross_validation": [
+        {
+          "C": 0.0001,
+          "fold_macro_f1": [
+            0.3026864035087719,
+            0.2816159813063838,
+            0.2550954592363261,
+            0.28339678687975906,
+            0.33686895810955964
+          ],
+          "mean_macro_f1": 0.2919327178081601,
+          "sample_std_macro_f1": 0.03029516560658788
+        },
+        {
+          "C": 0.001,
+          "fold_macro_f1": [
+            0.658133937953732,
+            0.6220171760638493,
+            0.6253129568438301,
+            0.6296001302429831,
+            0.7293632723865282
+          ],
+          "mean_macro_f1": 0.6528854946981845,
+          "sample_std_macro_f1": 0.04508797726003748
+        },
+        {
+          "C": 0.01,
+          "fold_macro_f1": [
+            0.8524550956364082,
+            0.8848246287762418,
+            0.872814244078612,
+            0.8351532567049809,
+            0.8128483245149911
+          ],
+          "mean_macro_f1": 0.8516191099422468,
+          "sample_std_macro_f1": 0.028839370614021875
+        },
+        {
+          "C": 0.1,
+          "fold_macro_f1": [
+            0.9066773504273505,
+            0.9190762817515973,
+            0.8599937312580992,
+            0.8437854808831821,
+            0.8493993873304219
+          ],
+          "mean_macro_f1": 0.8757864463301301,
+          "sample_std_macro_f1": 0.034633821361129725
+        },
+        {
+          "C": 1.0,
+          "fold_macro_f1": [
+            0.8840143865287543,
+            0.942741935483871,
+            0.8766024524645214,
+            0.9210427503530951,
+            0.8738920057167184
+          ],
+          "mean_macro_f1": 0.8996587061093921,
+          "sample_std_macro_f1": 0.030633724952877334
+        },
+        {
+          "C": 10.0,
+          "fold_macro_f1": [
+            0.8630140468850147,
+            0.9642023685127135,
+            0.8900913645741232,
+            0.9084481929309516,
+            0.865054950902652
+          ],
+          "mean_macro_f1": 0.898162184761091,
+          "sample_std_macro_f1": 0.041423805059476064
+        },
+        {
+          "C": 100.0,
+          "fold_macro_f1": [
+            0.8516753202521703,
+            0.9642023685127135,
+            0.8778882994400236,
+            0.8838575217885563,
+            0.8531330844549236
+          ],
+          "mean_macro_f1": 0.8861513188896775,
+          "sample_std_macro_f1": 0.045946446081459494
+        }
+      ],
+      "selected_C": 1.0,
+      "selected_C_train_cv_macro_f1": 0.8996587061093921,
+      "validation_metrics": {
+        "accuracy": 0.9139784946236559,
+        "macro_precision": 0.9202694235588974,
+        "macro_recall": 0.9157096171802056,
+        "macro_f1": 0.9165551009057683,
+        "weighted_f1": 0.9143249568417319
+      },
+      "validation_per_class": {
+        "geometric": {
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1-score": 0.967741935483871,
+          "support": 15.0
+        },
+        "animal": {
+          "precision": 0.9285714285714286,
+          "recall": 0.8125,
+          "f1-score": 0.8666666666666667,
+          "support": 16.0
+        },
+        "antique object": {
+          "precision": 0.9375,
+          "recall": 0.9375,
+          "f1-score": 0.9375,
+          "support": 16.0
+        },
+        "plant": {
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9655172413793104,
+          "support": 15.0
+        },
+        "Chinese character": {
+          "precision": 0.9285714285714286,
+          "recall": 0.9285714285714286,
+          "f1-score": 0.9285714285714286,
+          "support": 14.0
+        },
+        "combined": {
+          "precision": 0.7894736842105263,
+          "recall": 0.8823529411764706,
+          "f1-score": 0.8333333333333334,
+          "support": 17.0
+        },
+        "accuracy": 0.9139784946236559,
+        "macro avg": {
+          "precision": 0.9202694235588974,
+          "recall": 0.9157096171802056,
+          "f1-score": 0.9165551009057683,
+          "support": 93.0
+        },
+        "weighted avg": {
+          "precision": 0.9176418869755033,
+          "recall": 0.9139784946236559,
+          "f1-score": 0.9143249568417319,
+          "support": 93.0
+        }
+      },
+      "validation_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          15,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          14,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          13,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          15
+        ]
+      ],
+      "prediction_relative": "results/frozen_linear_probe_fgclip2_base_validation_20261207_233845_919314.csv",
+      "prediction_sha256": "8fbb25391eb3b050ff66d639bfafc8c50a4f5ce174bb1a01be0d5359aaf6aa85",
+      "backbone_parameter_updates": 0,
+      "test_evaluated": false
+    }
+  ],
+  "ranking_by_validation_macro_f1": [
+    "fgclip2_base"
+  ],
+  "selected_by_validation_macro_f1": "fgclip2_base",
+  "interpretation_scope": "frozen_representation_linear_separability_only",
+  "backbone_parameter_updates": 0,
+  "test_dataset_instantiated": false,
+  "test_evaluated": false,
+  "sklearn_version": "1.9.1"
+}

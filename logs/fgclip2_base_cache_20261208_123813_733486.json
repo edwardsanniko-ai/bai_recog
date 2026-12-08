@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-12-08T12:38:13.733486+08:00",
+  "status": "fgclip2_base_features_cached_no_training_or_metrics",
+  "paper_model": "qihoo360/fg-clip2-base",
+  "model_repo": "qihoo360/fg-clip2-base",
+  "resolved_revision": "430fbc8a912c86fd4de601381b6245a0edab22f0",
+  "weights_sha256": "5328bf1538afb4b7f4aa844f749655285d0d79490f31a25aeefc5603d9b173fe",
+  "config_relative": "configs/baseline_fgclip2_base.json",
+  "config_sha256": "23c15071c1d3f19d28d4b924fbd206a5cd8f97fe3bb4c48d5f2efe08f2816ae4",
+  "script_sha256": "8fe1f285fbe43398d643516c7724f022ad226464ea55aa0a36161df972a90e7d",
+  "code_commit": "c58845e8941687cfd0e57437be84d28939b747fd",
+  "smoke_report_relative": "logs/fgclip2_base_smoke_20261208_123236_466699.json",
+  "smoke_report_sha256": "705dc1008306c7017cd2a52a919e8a438d3fb492a3a5ba9379bc06d5bedb5a7d",
+  "manifest_sha256": "c88f5d1ed93293e5a69d13ea68581d551e68e47b3a52357187cfbb08b8dda04d",
+  "cache_relative": "cache/fgclip2_base_features_20261208_123813_733486.npz",
+  "cache_sha256": "0d8145baab5b4c8728e4d6fdacf2151d0cc29c20307ae3130943c6119dd8f714",
+  "feature_source": "official_fgclip2_get_image_features_naflex",
+  "feature_shape": [
+    620,
+    768
+  ],
+  "feature_dtype": "float32",
+  "label_shape": [
+    620
+  ],
+  "all_finite": true,
+  "readback_identical": true,
+  "split_counts": {
+    "train": 434,
+    "validation": 93,
+    "test": 93
+  },
+  "extraction_batch_size": 1,
+  "extraction_seconds": 318.49,
+  "peak_gpu_gib": 1.4797,
+  "all_parameters_frozen": true,
+  "optimizer_updates": 0,
+  "classification_performed": false,
+  "test_evaluated": false,
+  "allow_tf32": false,
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch_version": "2.8.0+cu128",
+  "transformers_version": "4.57.3",
+  "pillow_version": "11.3.0"
+}

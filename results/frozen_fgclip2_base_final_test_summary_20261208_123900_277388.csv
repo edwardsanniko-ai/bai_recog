@@ -1,0 +1,2 @@
+model,Accuracy,Precision_macro,Recall_macro,F1_macro,correct,total
+fgclip2_base,0.8172043010752689,0.818804466230937,0.8225081699346406,0.8171001147281983,76,93
