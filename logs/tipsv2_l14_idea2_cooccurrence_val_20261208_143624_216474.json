@@ -1,0 +1,1140 @@
+{
+  "timestamp": "2026-12-08T14:36:24.216474+08:00",
+  "status": "tipsv2_l14_idea2_semantic_cooccurrence_ablation_val_only",
+  "token_cache": "cache/tipsv2_l14_all_tokens_20261208_141001_812011.npz",
+  "text_cache": "cache/tipsv2_l14_text_prototypes.npz",
+  "code_commit": "2bec90daff123202bb5eac687ae8e4d4a66b8a92",
+  "sklearn_version": "1.9.1",
+  "test_evaluated": false,
+  "backbone_parameter_updates": 0,
+  "categories": [
+    "geometric",
+    "animal",
+    "antique object",
+    "plant",
+    "Chinese character",
+    "combined"
+  ],
+  "results": [
+    {
+      "feature_dim": 1024,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9084703929479062,
+      "val_accuracy": 0.9139784946236559,
+      "val_macro_precision": 0.9167542016806722,
+      "val_macro_recall": 0.917016806722689,
+      "val_macro_f1": 0.9159333919295968,
+      "val_correct": 85,
+      "val_per_class_f1": {
+        "geometric": 0.967741935483871,
+        "animal": 0.8666666666666667,
+        "antique object": 0.9090909090909091,
+        "plant": 1.0,
+        "Chinese character": 0.9285714285714286,
+        "combined": 0.8235294117647058
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          15,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          13,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "variant": "A0_cls_only",
+      "description": "Baseline: CLS only (1024D)"
+    },
+    {
+      "feature_dim": 1078,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9106751794583101,
+      "val_accuracy": 0.9354838709677419,
+      "val_macro_precision": 0.940958605664488,
+      "val_macro_recall": 0.9386437908496732,
+      "val_macro_f1": 0.9389081550306441,
+      "val_correct": 87,
+      "val_per_class_f1": {
+        "geometric": 1.0,
+        "animal": 0.9032258064516129,
+        "antique object": 0.9411764705882353,
+        "plant": 0.9655172413793104,
+        "Chinese character": 1.0,
+        "combined": 0.8235294117647058
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          14,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "variant": "A0+B1_text_cooc_w03",
+      "description": "CLS + Text-guided spatial co-occurrence (w=0.3)"
+    },
+    {
+      "feature_dim": 1078,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.91068912345233,
+      "val_accuracy": 0.9354838709677419,
+      "val_macro_precision": 0.940958605664488,
+      "val_macro_recall": 0.9386437908496732,
+      "val_macro_f1": 0.9389081550306441,
+      "val_correct": 87,
+      "val_per_class_f1": {
+        "geometric": 1.0,
+        "animal": 0.9032258064516129,
+        "antique object": 0.9411764705882353,
+        "plant": 0.9655172413793104,
+        "Chinese character": 1.0,
+        "combined": 0.8235294117647058
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          14,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "variant": "A0+B1_text_cooc_w05",
+      "description": "CLS + Text-guided spatial co-occurrence (w=0.5)"
+    },
+    {
+      "feature_dim": 1078,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9190596397581446,
+      "val_accuracy": 0.9247311827956989,
+      "val_macro_precision": 0.9294526143790849,
+      "val_macro_recall": 0.9282271241830066,
+      "val_macro_f1": 0.9281842173617348,
+      "val_correct": 86,
+      "val_per_class_f1": {
+        "geometric": 0.967741935483871,
+        "animal": 0.9032258064516129,
+        "antique object": 0.9090909090909091,
+        "plant": 0.9655172413793104,
+        "Chinese character": 1.0,
+        "combined": 0.8235294117647058
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          15,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          14,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "variant": "A0+B2_vis_proto_cooc_w05",
+      "description": "CLS + Fold-safe visual-proto spatial co-occurrence"
+    },
+    {
+      "feature_dim": 1078,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9164525448521992,
+      "val_accuracy": 0.9139784946236559,
+      "val_macro_precision": 0.9210336912542795,
+      "val_macro_recall": 0.9178104575163398,
+      "val_macro_f1": 0.9181694587701261,
+      "val_correct": 85,
+      "val_per_class_f1": {
+        "geometric": 0.967741935483871,
+        "animal": 0.8666666666666667,
+        "antique object": 0.9090909090909091,
+        "plant": 0.9655172413793104,
+        "Chinese character": 1.0,
+        "combined": 0.8
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          15,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          14,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "variant": "A0+B3_dual_proto_cooc_w05",
+      "description": "CLS + Dual (Text+Visual) spatial co-occurrence"
+    },
+    {
+      "feature_dim": 1078,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9218401027474943,
+      "val_accuracy": 0.8924731182795699,
+      "val_macro_precision": 0.8991752256458138,
+      "val_macro_recall": 0.8975898692810458,
+      "val_macro_f1": 0.8975468975468975,
+      "val_correct": 83,
+      "val_per_class_f1": {
+        "geometric": 0.9333333333333333,
+        "animal": 0.8,
+        "antique object": 0.9090909090909091,
+        "plant": 1.0,
+        "Chinese character": 1.0,
+        "combined": 0.7428571428571429
+      },
+      "val_confusion_matrix": [
+        [
+          14,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          12,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          1,
+          0,
+          15,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          0,
+          13
+        ]
+      ],
+      "variant": "A0+B4_elem_svc_cooc_w05",
+      "description": "CLS + Fold-safe 5-element probe spatial co-occurrence"
+    },
+    {
+      "feature_dim": 1078,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9218401027474943,
+      "val_accuracy": 0.9032258064516129,
+      "val_macro_precision": 0.907843137254902,
+      "val_macro_recall": 0.9080065359477124,
+      "val_macro_f1": 0.9076399670327565,
+      "val_correct": 84,
+      "val_per_class_f1": {
+        "geometric": 0.9333333333333333,
+        "animal": 0.8387096774193549,
+        "antique object": 0.9090909090909091,
+        "plant": 1.0,
+        "Chinese character": 1.0,
+        "combined": 0.7647058823529411
+      },
+      "val_confusion_matrix": [
+        [
+          14,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          13,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          15,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          0,
+          13
+        ]
+      ],
+      "variant": "A0+B5_dual_svc_cooc_w05",
+      "description": "CLS + Dual (Text+5-element probe) spatial co-occurrence"
+    },
+    {
+      "feature_dim": 3072,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9313225213574622,
+      "val_accuracy": 0.9354838709677419,
+      "val_macro_precision": 0.9401649548708372,
+      "val_macro_recall": 0.9393382352941176,
+      "val_macro_f1": 0.9385620915032679,
+      "val_correct": 87,
+      "val_per_class_f1": {
+        "geometric": 1.0,
+        "animal": 0.8666666666666667,
+        "antique object": 0.9411764705882353,
+        "plant": 1.0,
+        "Chinese character": 1.0,
+        "combined": 0.8235294117647058
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "variant": "A4_cls_mean_std",
+      "description": "Idea 1 Best: CLS + Patch Mean + Patch Std (3072D)"
+    },
+    {
+      "feature_dim": 3126,
+      "selected_C": 100.0,
+      "train_cv_macro_f1": 0.9171804061285348,
+      "val_accuracy": 0.9354838709677419,
+      "val_macro_precision": 0.940958605664488,
+      "val_macro_recall": 0.9386437908496732,
+      "val_macro_f1": 0.9389081550306441,
+      "val_correct": 87,
+      "val_per_class_f1": {
+        "geometric": 1.0,
+        "animal": 0.9032258064516129,
+        "antique object": 0.9411764705882353,
+        "plant": 0.9655172413793104,
+        "Chinese character": 1.0,
+        "combined": 0.8235294117647058
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          14,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "variant": "A4+B1_text_cooc_w03",
+      "description": "A4 + Text spatial co-occurrence (w=0.3)"
+    },
+    {
+      "feature_dim": 3126,
+      "selected_C": 100.0,
+      "train_cv_macro_f1": 0.9096363750132154,
+      "val_accuracy": 0.9247311827956989,
+      "val_macro_precision": 0.9293981481481483,
+      "val_macro_recall": 0.9288398692810458,
+      "val_macro_f1": 0.9282620833077223,
+      "val_correct": 86,
+      "val_per_class_f1": {
+        "geometric": 1.0,
+        "animal": 0.875,
+        "antique object": 0.9411764705882353,
+        "plant": 0.9655172413793104,
+        "Chinese character": 1.0,
+        "combined": 0.7878787878787878
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          14,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          0,
+          13
+        ]
+      ],
+      "variant": "A4+B1_text_cooc_w05",
+      "description": "A4 + Text spatial co-occurrence (w=0.5)"
+    },
+    {
+      "feature_dim": 3126,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9219360022834581,
+      "val_accuracy": 0.9354838709677419,
+      "val_macro_precision": 0.938031045751634,
+      "val_macro_recall": 0.9393382352941176,
+      "val_macro_f1": 0.9380905832518737,
+      "val_correct": 87,
+      "val_per_class_f1": {
+        "geometric": 0.967741935483871,
+        "animal": 0.9032258064516129,
+        "antique object": 0.9090909090909091,
+        "plant": 1.0,
+        "Chinese character": 1.0,
+        "combined": 0.8484848484848485
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          15,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "variant": "A4+B2_vis_proto_cooc_w03",
+      "description": "A4 + Visual-proto spatial co-occurrence (w=0.3)"
+    },
+    {
+      "feature_dim": 3126,
+      "selected_C": 100.0,
+      "train_cv_macro_f1": 0.9196720918387531,
+      "val_accuracy": 0.9139784946236559,
+      "val_macro_precision": 0.9197303921568628,
+      "val_macro_recall": 0.9171160130718955,
+      "val_macro_f1": 0.9173222808184858,
+      "val_correct": 85,
+      "val_per_class_f1": {
+        "geometric": 0.967741935483871,
+        "animal": 0.875,
+        "antique object": 0.9090909090909091,
+        "plant": 0.9285714285714286,
+        "Chinese character": 1.0,
+        "combined": 0.8235294117647058
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          15,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          13,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "variant": "A4+B3_dual_proto_cooc_w03",
+      "description": "A4 + Dual-proto spatial co-occurrence (w=0.3)"
+    },
+    {
+      "feature_dim": 3126,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9259150301455641,
+      "val_accuracy": 0.8817204301075269,
+      "val_macro_precision": 0.8896514161220043,
+      "val_macro_recall": 0.8864787581699347,
+      "val_macro_f1": 0.8874986958412987,
+      "val_correct": 82,
+      "val_per_class_f1": {
+        "geometric": 0.9333333333333333,
+        "animal": 0.7741935483870968,
+        "antique object": 0.9090909090909091,
+        "plant": 0.9655172413793104,
+        "Chinese character": 1.0,
+        "combined": 0.7428571428571429
+      },
+      "val_confusion_matrix": [
+        [
+          14,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          12,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          1,
+          0,
+          15,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          14,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          0,
+          13
+        ]
+      ],
+      "variant": "A4+B4_elem_svc_cooc_w03",
+      "description": "A4 + 5-element probe spatial co-occurrence (w=0.3)"
+    },
+    {
+      "feature_dim": 3126,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9187767989539403,
+      "val_accuracy": 0.8817204301075269,
+      "val_macro_precision": 0.8910084411632399,
+      "val_macro_recall": 0.8871732026143792,
+      "val_macro_f1": 0.8872111923836061,
+      "val_correct": 82,
+      "val_per_class_f1": {
+        "geometric": 0.9333333333333333,
+        "animal": 0.7586206896551724,
+        "antique object": 0.9090909090909091,
+        "plant": 1.0,
+        "Chinese character": 1.0,
+        "combined": 0.7222222222222222
+      },
+      "val_confusion_matrix": [
+        [
+          14,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          11,
+          0,
+          0,
+          0,
+          5
+        ],
+        [
+          1,
+          0,
+          15,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          0,
+          13
+        ]
+      ],
+      "variant": "A4+B5_dual_svc_cooc_w03",
+      "description": "A4 + Dual-SVC spatial co-occurrence (w=0.3)"
+    },
+    {
+      "feature_dim": 8246,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9216114735386147,
+      "val_accuracy": 0.9354838709677419,
+      "val_macro_precision": 0.940958605664488,
+      "val_macro_recall": 0.9386437908496732,
+      "val_macro_f1": 0.9389081550306441,
+      "val_correct": 87,
+      "val_per_class_f1": {
+        "geometric": 1.0,
+        "animal": 0.9032258064516129,
+        "antique object": 0.9411764705882353,
+        "plant": 0.9655172413793104,
+        "Chinese character": 1.0,
+        "combined": 0.8235294117647058
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          14,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "variant": "A4+B6_text_attn_pool",
+      "description": "A4 + Text spatial co-occurrence + Text-guided patch attn pool"
+    },
+    {
+      "feature_dim": 8246,
+      "selected_C": 10.0,
+      "train_cv_macro_f1": 0.9167544870191167,
+      "val_accuracy": 0.9247311827956989,
+      "val_macro_precision": 0.9286589635854341,
+      "val_macro_recall": 0.9289215686274509,
+      "val_macro_f1": 0.9278381538343589,
+      "val_correct": 86,
+      "val_per_class_f1": {
+        "geometric": 0.967741935483871,
+        "animal": 0.8666666666666667,
+        "antique object": 0.9090909090909091,
+        "plant": 1.0,
+        "Chinese character": 1.0,
+        "combined": 0.8235294117647058
+      },
+      "val_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          15,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "variant": "A4+B7_dual_attn_pool",
+      "description": "A4 + Dual spatial co-occurrence + Dual-guided patch attn pool"
+    }
+  ]
+}
