@@ -1,0 +1,230 @@
+{
+  "timestamp": "2026-12-08T00:04:52.465828-05:00",
+  "status": "frozen_linear_probe_validation_comparison_complete",
+  "config_relative": "configs/frozen_linear_probe_single_deepseek_vit_412m.json",
+  "config_sha256": "e784bf9bb92eccd5b7f4bbd64ba51b2ac6c3d6f9cb0ac34c820ef042692b49c0",
+  "manifest_sha256": "c88f5d1ed93293e5a69d13ea68581d551e68e47b3a52357187cfbb08b8dda04d",
+  "train_count": 434,
+  "validation_count": 93,
+  "results": [
+    {
+      "model_id": "deepseek_vit_412m",
+      "cache_relative": "cache/deepseek_vit_412m_features_20261208_130417_076434.npz",
+      "cache_sha256": "551e4a7d52c9a4bf6d5ebb569e9f215e4b7f4ff3fdcd07d54df56753b4b37131",
+      "feature_dimension": 1024,
+      "model_metadata": {
+        "model_id": "timm/deepseek_vit_412m.deepseek_v4_1_flash",
+        "model_revision": "7c9d15249ed2b8f6eb037c11f46a6565829e5492"
+      },
+      "C_cross_validation": [
+        {
+          "C": 0.0001,
+          "fold_macro_f1": [
+            0.26451910972198966,
+            0.30194938539994165,
+            0.25002723311546843,
+            0.2759259259259259,
+            0.3653846153846154
+          ],
+          "mean_macro_f1": 0.2915612539095882,
+          "sample_std_macro_f1": 0.045438469115055315
+        },
+        {
+          "C": 0.001,
+          "fold_macro_f1": [
+            0.5161490933640236,
+            0.5326158893053164,
+            0.5744913213302173,
+            0.5272617819057447,
+            0.6499290288505974
+          ],
+          "mean_macro_f1": 0.5600894229511798,
+          "sample_std_macro_f1": 0.05486750198639682
+        },
+        {
+          "C": 0.01,
+          "fold_macro_f1": [
+            0.7794708994708995,
+            0.8455350205350206,
+            0.8289096146715723,
+            0.7952448785782118,
+            0.8605111363732054
+          ],
+          "mean_macro_f1": 0.821934309925782,
+          "sample_std_macro_f1": 0.03394586473132178
+        },
+        {
+          "C": 0.1,
+          "fold_macro_f1": [
+            0.8207338638373121,
+            0.8762122375832054,
+            0.8743223443223443,
+            0.7968559574163022,
+            0.8363112781216229
+          ],
+          "mean_macro_f1": 0.8408871362561573,
+          "sample_std_macro_f1": 0.03439336236499098
+        },
+        {
+          "C": 1.0,
+          "fold_macro_f1": [
+            0.8408568555627379,
+            0.8885599519748575,
+            0.8866649825270515,
+            0.9057461605331788,
+            0.8495625877439004
+          ],
+          "mean_macro_f1": 0.8742781076683454,
+          "sample_std_macro_f1": 0.027728510211093464
+        },
+        {
+          "C": 10.0,
+          "fold_macro_f1": [
+            0.8430255293000392,
+            0.9564534231200899,
+            0.8971100164203613,
+            0.8966027023836355,
+            0.8875678051058102
+          ],
+          "mean_macro_f1": 0.8961518952659873,
+          "sample_std_macro_f1": 0.04041501221504451
+        },
+        {
+          "C": 100.0,
+          "fold_macro_f1": [
+            0.8525586136936711,
+            0.977665544332211,
+            0.8876228369331818,
+            0.8743938054282884,
+            0.8987654320987654
+          ],
+          "mean_macro_f1": 0.8982012464972235,
+          "sample_std_macro_f1": 0.04763622535475477
+        }
+      ],
+      "selected_C": 100.0,
+      "selected_C_train_cv_macro_f1": 0.8982012464972235,
+      "validation_metrics": {
+        "accuracy": 0.8924731182795699,
+        "macro_precision": 0.8945319794584501,
+        "macro_recall": 0.895407329598506,
+        "macro_f1": 0.8935180001990347,
+        "weighted_f1": 0.8913874563207156
+      },
+      "validation_per_class": {
+        "geometric": {
+          "precision": 0.8823529411764706,
+          "recall": 1.0,
+          "f1-score": 0.9375,
+          "support": 15.0
+        },
+        "animal": {
+          "precision": 0.8235294117647058,
+          "recall": 0.875,
+          "f1-score": 0.8484848484848485,
+          "support": 16.0
+        },
+        "antique object": {
+          "precision": 0.9375,
+          "recall": 0.9375,
+          "f1-score": 0.9375,
+          "support": 16.0
+        },
+        "plant": {
+          "precision": 0.9285714285714286,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.896551724137931,
+          "support": 15.0
+        },
+        "Chinese character": {
+          "precision": 0.9285714285714286,
+          "recall": 0.9285714285714286,
+          "f1-score": 0.9285714285714286,
+          "support": 14.0
+        },
+        "combined": {
+          "precision": 0.8666666666666667,
+          "recall": 0.7647058823529411,
+          "f1-score": 0.8125,
+          "support": 17.0
+        },
+        "accuracy": 0.8924731182795699,
+        "macro avg": {
+          "precision": 0.8945319794584501,
+          "recall": 0.895407329598506,
+          "f1-score": 0.8935180001990347,
+          "support": 93.0
+        },
+        "weighted avg": {
+          "precision": 0.8932652630944851,
+          "recall": 0.8924731182795699,
+          "f1-score": 0.8913874563207156,
+          "support": 93.0
+        }
+      },
+      "validation_confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          15,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          13,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          13,
+          0
+        ],
+        [
+          0,
+          3,
+          1,
+          0,
+          0,
+          13
+        ]
+      ],
+      "prediction_relative": "results/frozen_linear_probe_deepseek_vit_412m_validation_20261208_000452_465828.csv",
+      "prediction_sha256": "ac7fdf108f6b0eb67b6ac3dc5d2a1b00f4b8eba15f3957979f1df9694d6f2593",
+      "backbone_parameter_updates": 0,
+      "test_evaluated": false
+    }
+  ],
+  "ranking_by_validation_macro_f1": [
+    "deepseek_vit_412m"
+  ],
+  "selected_by_validation_macro_f1": "deepseek_vit_412m",
+  "interpretation_scope": "frozen_representation_linear_separability_only",
+  "backbone_parameter_updates": 0,
+  "test_dataset_instantiated": false,
+  "test_evaluated": false,
+  "sklearn_version": "1.9.1"
+}

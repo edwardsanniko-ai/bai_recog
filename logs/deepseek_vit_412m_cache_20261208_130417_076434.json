@@ -1,0 +1,68 @@
+{
+  "timestamp": "2026-12-08T13:04:17.076434+08:00",
+  "status": "deepseek_vit_412m_features_cached_no_training_or_metrics",
+  "paper_model": "timm/deepseek_vit_412m.deepseek_v4_1_flash",
+  "timm_model": "deepseek_vit_412m.deepseek_v4_1_flash",
+  "weights_repo": "timm/deepseek_vit_412m.deepseek_v4_1_flash",
+  "resolved_revision": "7c9d15249ed2b8f6eb037c11f46a6565829e5492",
+  "weights_sha256": "e74034b83e2b5f430f1e9d19b66c5e4710d021c69a941c5a954be2ac1f772d1e",
+  "config_relative": "configs/baseline_deepseek_vit_412m.json",
+  "config_sha256": "103b786a3069e9018822862d780258349ece8b63dfd1f9c8cd0bc2741ac7e885",
+  "script_sha256": "4f0487c0ed3a5d42780123f542ff4d59a15c99e0a5a9e8a3564a4bba154d95b7",
+  "code_commit": "6482ec77f24777a7511e54ff83f041a5989f5279",
+  "smoke_report_relative": "logs/deepseek_vit_412m_smoke_20261208_122056_130419.json",
+  "smoke_report_sha256": "d75f868df19f3bf8127ccd6d00c39cf54c89f20616e61b6e4abbff65fd9e07d0",
+  "manifest_sha256": "c88f5d1ed93293e5a69d13ea68581d551e68e47b3a52357187cfbb08b8dda04d",
+  "cache_relative": "cache/deepseek_vit_412m_features_20261208_130417_076434.npz",
+  "cache_sha256": "551e4a7d52c9a4bf6d5ebb569e9f215e4b7f4ff3fdcd07d54df56753b4b37131",
+  "feature_source": "official_timm_deepseek_vit_412m_avg_rmsnorm",
+  "feature_shape": [
+    620,
+    1024
+  ],
+  "feature_dtype": "float32",
+  "label_shape": [
+    620
+  ],
+  "all_finite": true,
+  "readback_identical": true,
+  "split_counts": {
+    "train": 434,
+    "validation": 93,
+    "test": 93
+  },
+  "extraction_batch_size": 8,
+  "extraction_seconds": 1504.33,
+  "peak_gpu_gib": 1.9263,
+  "all_parameters_frozen": true,
+  "optimizer_updates": 0,
+  "classification_performed": false,
+  "test_evaluated": false,
+  "allow_tf32": false,
+  "compute_dtype": "bfloat16_autocast_output_float32",
+  "data_config": {
+    "input_size": [
+      3,
+      546,
+      546
+    ],
+    "interpolation": "bicubic",
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "crop_pct": 1.0,
+    "crop_mode": "border"
+  },
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch_version": "2.8.0+cu128",
+  "timm_version": "1.0.31",
+  "pillow_version": "11.3.0"
+}

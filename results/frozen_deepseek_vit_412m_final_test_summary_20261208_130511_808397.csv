@@ -1,0 +1,2 @@
+model,Accuracy,Precision_macro,Recall_macro,F1_macro,correct,total
+deepseek_vit_412m,0.7956989247311828,0.7972883597883599,0.7969771241830065,0.796292176492399,74,93

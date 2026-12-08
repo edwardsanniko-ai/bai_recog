@@ -1,0 +1,50 @@
+{
+  "experiment_name": "frozen_backbone_linear_svm_validation_deepseek_vit_412m",
+  "status": "locked_before_evaluation",
+  "research_question": "Evaluate DeepSeek-V4.1-Flash ViT-412M (2026-09) under the exact locked frozen LinearSVC protocol.",
+  "models": [
+    {
+      "id": "deepseek_vit_412m",
+      "cache": "cache/deepseek_vit_412m_features_20261208_130417_076434.npz"
+    }
+  ],
+  "fixed_split": {
+    "train": 434,
+    "validation": 93,
+    "test": 93,
+    "manifest": "data/splits.json"
+  },
+  "feature_processing": "per_sample_l2_normalization_only",
+  "classifier": "sklearn.svm.LinearSVC",
+  "classifier_settings": {
+    "penalty": "l2",
+    "loss": "squared_hinge",
+    "dual": "auto",
+    "class_weight": null,
+    "max_iter": 20000,
+    "tol": 0.0001
+  },
+  "C_grid": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "C_selection": {
+    "method": "StratifiedKFold on the 434 training samples only",
+    "folds": 5,
+    "shuffle": true,
+    "seed": 42,
+    "metric": "macro_f1",
+    "tie_break": "smallest_C"
+  },
+  "final_fit": "refit selected C on all 434 training samples",
+  "final_evaluation": "one evaluation on the fixed 93-image validation split",
+  "test_split_allowed": false,
+  "optimizer_updates_to_backbones": 0,
+  "selection_metric": "validation_macro_f1",
+  "notes": "Single-model validation under identical locked protocol."
+}

@@ -1,0 +1,42 @@
+{
+  "experiment_name": "locked_frozen_deepseek_vit_412m_final_test",
+  "status": "locked_before_test_evaluation",
+  "validation_report": "logs/frozen_linear_probe_comparison_20261208_000452_465828.json",
+  "validation_report_sha256": "3cf36c40ed12055c9f228e40cd01ec8e52901cd18d61952fe36db1249679c7c2",
+  "validation_config": "configs/frozen_linear_probe_single_deepseek_vit_412m.json",
+  "validation_config_sha256": "e784bf9bb92eccd5b7f4bbd64ba51b2ac6c3d6f9cb0ac34c820ef042692b49c0",
+  "manifest": "data/splits.json",
+  "manifest_sha256": "c88f5d1ed93293e5a69d13ea68581d551e68e47b3a52357187cfbb08b8dda04d",
+  "sklearn_version": "1.9.1",
+  "models": [
+    {
+      "id": "deepseek_vit_412m",
+      "C": 100.0,
+      "cache": "cache/deepseek_vit_412m_features_20261208_130417_076434.npz",
+      "cache_sha256": "551e4a7d52c9a4bf6d5ebb569e9f215e4b7f4ff3fdcd07d54df56753b4b37131"
+    }
+  ],
+  "feature_processing": "per_sample_l2_normalization_float64",
+  "fit_split": "train",
+  "fit_count": 434,
+  "validation_used_for_refit": false,
+  "test_split": "test",
+  "test_count": 93,
+  "metrics": [
+    "accuracy",
+    "macro_precision",
+    "macro_recall",
+    "macro_f1"
+  ],
+  "zero_division": 0,
+  "report_per_class": true,
+  "confusion_matrix_rows": "true",
+  "confusion_matrix_columns": "predicted",
+  "backbone_parameter_updates": 0,
+  "hyperparameter_search_during_final_test": false,
+  "ensemble": false,
+  "test_time_augmentation": false,
+  "post_test_tuning_allowed": false,
+  "historical_test_exposure": true,
+  "historical_test_exposure_note": "Evaluated on the exact same 93 test images and identical train-only LinearSVC protocol as frozen_top4_final_test.json."
+}

@@ -1,0 +1,65 @@
+{
+  "timestamp": "2026-12-08T12:20:56.130419+08:00",
+  "status": "deepseek_vit_412m_single_image_smoke_passed_no_training",
+  "paper_model": "timm/deepseek_vit_412m.deepseek_v4_1_flash",
+  "timm_model": "deepseek_vit_412m.deepseek_v4_1_flash",
+  "weights_repo": "timm/deepseek_vit_412m.deepseek_v4_1_flash",
+  "requested_revision": "7c9d15249ed2b8f6eb037c11f46a6565829e5492",
+  "resolved_revision": "7c9d15249ed2b8f6eb037c11f46a6565829e5492",
+  "weights_sha256": "e74034b83e2b5f430f1e9d19b66c5e4710d021c69a941c5a954be2ac1f772d1e",
+  "config_relative": "configs/baseline_deepseek_vit_412m.json",
+  "config_sha256": "103b786a3069e9018822862d780258349ece8b63dfd1f9c8cd0bc2741ac7e885",
+  "script_sha256": "4f698879e69494b5cdaf98d279f294e9c594ebcd8038cacdb4daaee752935ccd",
+  "code_commit": "c58845e8941687cfd0e57437be84d28939b747fd",
+  "manifest_sha256": "c88f5d1ed93293e5a69d13ea68581d551e68e47b3a52357187cfbb08b8dda04d",
+  "sample_index": 237,
+  "image_relative": "antique-object patterns/博古纹29.png",
+  "image_sha256": "e44349b9440fc2c536b395934c30482206331ef32008021dcb5032a5d3e1227d",
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "input_shape": [
+    1,
+    3,
+    546,
+    546
+  ],
+  "feature_source": "official_timm_deepseek_vit_412m_avg_rmsnorm",
+  "feature_shape": [
+    1,
+    1024
+  ],
+  "feature_dtype": "float32",
+  "all_finite": true,
+  "all_parameters_frozen": true,
+  "parameter_count": 411842560,
+  "load_seconds": 14.8883,
+  "single_image_infer_seconds": 3.4906,
+  "peak_gpu_gib": 1.6579,
+  "optimizer_updates": 0,
+  "classification_performed": false,
+  "test_evaluated": false,
+  "allow_tf32": false,
+  "data_config": {
+    "input_size": [
+      3,
+      546,
+      546
+    ],
+    "interpolation": "bicubic",
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "crop_pct": 1.0,
+    "crop_mode": "border"
+  },
+  "torch_version": "2.8.0+cu128",
+  "timm_version": "1.0.31",
+  "pillow_version": "11.3.0"
+}
