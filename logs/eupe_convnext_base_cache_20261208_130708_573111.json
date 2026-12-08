@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-08T13:07:08.573111+08:00",
+  "status": "eupe_convnext_base_features_cached_no_training_or_metrics",
+  "paper_model": "facebook/EUPE-ConvNeXt-B",
+  "resolved_revision": "f6a9b1c5e01a45db93bf625f551257186c3a6d2c",
+  "config_relative": "configs/baseline_eupe_convnext_base.json",
+  "config_sha256": "d274f33f31c1683fb037a0b1e7654e7c78e1493dcd0413fc956fbfe3c0b16499",
+  "script_sha256": "24b9bbb172157e4a7e4f3323bc650f0bc4a794a4060d7b472a5858f4f823e86d",
+  "smoke_report_relative": "logs/eupe_convnext_base_smoke_20261208_130508_286254.json",
+  "smoke_report_sha256": "b00e24977cad4618ff41598da8a981f7fc7d6073575b6b582701b0b7a97e103c",
+  "manifest_sha256": "c88f5d1ed93293e5a69d13ea68581d551e68e47b3a52357187cfbb08b8dda04d",
+  "weights_sha256": "b0fc5487ee22aaf99ebd535b6eb542b2df083cc0ade58ab31351bf882955e467",
+  "code_commit": "3b72bceeb0ef416122b27df25c00a1328ca94a37",
+  "cache_relative": "cache/eupe_convnext_base_features_20261208_130708_573111.npz",
+  "cache_sha256": "b0597a5bf81105c4c263c5a14953d18a48b349d27530c5aa8875110099df439e",
+  "feature_source": "official_eupe_convnext_base_x_norm_clstoken",
+  "feature_shape": [
+    620,
+    1024
+  ],
+  "label_shape": [
+    620
+  ],
+  "dtype": "float32",
+  "all_finite": true,
+  "readback_identical": true,
+  "split_counts": {
+    "train": 434,
+    "validation": 93,
+    "test": 93
+  },
+  "extraction_batch_size": 16,
+  "all_parameters_frozen": true,
+  "excluded_distillation_projector_keys": [
+    "projectors.heads.dinov3radio_vitg16.cls.layers.0.weight",
+    "projectors.heads.dinov3radio_vitg16.cls.layers.1.bias",
+    "projectors.heads.dinov3radio_vitg16.cls.layers.1.weight",
+    "projectors.heads.dinov3radio_vitg16.cls.layers.3.weight",
+    "projectors.heads.dinov3radio_vitg16.patch.layers.0.weight",
+    "projectors.heads.dinov3radio_vitg16.patch.layers.1.bias",
+    "projectors.heads.dinov3radio_vitg16.patch.layers.1.weight",
+    "projectors.heads.dinov3radio_vitg16.patch.layers.3.weight"
+  ],
+  "optimizer_updates": 0,
+  "test_evaluated": false,
+  "classification_performed": false,
+  "allow_tf32": false,
+  "torch_version": "2.8.0+cu128",
+  "torchvision_version": "0.23.0+cu128",
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "peak_allocated_gpu_gib": 0.6584,
+  "elapsed_seconds": 113.479
+}

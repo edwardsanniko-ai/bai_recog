@@ -1,0 +1,42 @@
+{
+  "experiment_name": "locked_frozen_tipsv2_l14_final_test",
+  "status": "locked_before_test_evaluation",
+  "validation_report": "logs/frozen_linear_probe_comparison_20261208_002535_846632.json",
+  "validation_report_sha256": "418e4f7d034caade981167474c5a6231f22e57ca01d8494c89e7a74bda7fc676",
+  "validation_config": "configs/frozen_linear_probe_single_tipsv2_l14.json",
+  "validation_config_sha256": "169a4f66d9c96a7524e9c815541b79cba4220b23f423d864843999ea8d2be378",
+  "manifest": "data/splits.json",
+  "manifest_sha256": "c88f5d1ed93293e5a69d13ea68581d551e68e47b3a52357187cfbb08b8dda04d",
+  "sklearn_version": "1.9.1",
+  "models": [
+    {
+      "id": "tipsv2_l14",
+      "C": 10.0,
+      "cache": "cache/tipsv2_l14_features_20261208_132432_844011.npz",
+      "cache_sha256": "51f73c68c7d5e77110d84ca20470d06d2f5bc2dad50d76f890685121a23969c0"
+    }
+  ],
+  "feature_processing": "per_sample_l2_normalization_float64",
+  "fit_split": "train",
+  "fit_count": 434,
+  "validation_used_for_refit": false,
+  "test_split": "test",
+  "test_count": 93,
+  "metrics": [
+    "accuracy",
+    "macro_precision",
+    "macro_recall",
+    "macro_f1"
+  ],
+  "zero_division": 0,
+  "report_per_class": true,
+  "confusion_matrix_rows": "true",
+  "confusion_matrix_columns": "predicted",
+  "backbone_parameter_updates": 0,
+  "hyperparameter_search_during_final_test": false,
+  "ensemble": false,
+  "test_time_augmentation": false,
+  "post_test_tuning_allowed": false,
+  "historical_test_exposure": true,
+  "historical_test_exposure_note": "Evaluated on the exact same 93 test images and identical train-only LinearSVC protocol as frozen_top4_final_test.json."
+}

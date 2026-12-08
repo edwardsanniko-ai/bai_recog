@@ -50,6 +50,7 @@ def main() -> None:
     parser.add_argument("--config", required=True, help="Config filename under configs/")
     parser.add_argument("--data-root", type=Path, default=root.parent / "bai_data")
     parser.add_argument("--batch-size", type=int, default=8)
+    parser.add_argument("--bf16", action="store_true")
     args = parser.parse_args()
 
     config_path = root / "configs" / args.config
@@ -85,7 +86,7 @@ def main() -> None:
             with Image.open(path) as source:
                 tensors.append(transform(source.convert("RGB")))
         inputs = torch.stack(tensors)
-        feats = extract_features(model, inputs.to(device))
+        feats = extract_features(model, inputs.to(device), use_bf16=args.bf16)
         if feats.shape != (len(batch), config["expected_feature_dim"]) or not np.isfinite(feats).all():
             raise RuntimeError("Batch feature check failed.")
         batches.append(feats)
@@ -148,6 +149,7 @@ def main() -> None:
         "classification_performed": False,
         "test_evaluated": False,
         "allow_tf32": False,
+        "compute_dtype": "bfloat16_autocast_output_float32" if args.bf16 else "float32",
         "device": str(device),
         "gpu_name": torch.cuda.get_device_name(device) if device.type == "cuda" else None,
         "torch_version": torch.__version__,

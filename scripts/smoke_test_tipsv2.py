@@ -67,8 +67,10 @@ def load_model(root: Path, config: dict, device: torch.device):
     return model, weights_sha256
 
 
-def extract_features(model, pixel_values: torch.Tensor) -> np.ndarray:
-    with torch.inference_mode():
+def extract_features(model, pixel_values: torch.Tensor, use_bf16: bool = False) -> np.ndarray:
+    with torch.inference_mode(), torch.autocast(
+        device_type=pixel_values.device.type, dtype=torch.bfloat16, enabled=(use_bf16 and pixel_values.device.type == "cuda")
+    ):
         out = model.encode_image(pixel_values)
         cls = out.cls_token
         if cls.ndim == 3:

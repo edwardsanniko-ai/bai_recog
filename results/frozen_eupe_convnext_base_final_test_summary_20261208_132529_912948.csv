@@ -1,0 +1,2 @@
+model,Accuracy,Precision_macro,Recall_macro,F1_macro,correct,total
+eupe_convnext_base,0.8602150537634409,0.86315987933635,0.8609477124183007,0.8607492997198879,80,93
